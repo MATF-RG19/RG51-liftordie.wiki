@@ -1,0 +1,11 @@
+*Uradjeno:*
+* Formiran kostur main.c
+* Podesena kamera
+* Napravljen igrac
+
+*Za sledecu nedelju je planirano:*
+* Namestanje osvetljenja
+* Rad na izgledu igrice
+
+_Trenutni izgled:_
+!https://github.com/MATF-RG19/RG51-liftordie/blob/master/Slike/nedelja1.png(Slika 1)!
