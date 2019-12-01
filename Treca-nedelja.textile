@@ -1,0 +1,10 @@
+**Uradjeno:**
+* Pokusaj namestanja osnovnih pokreta igraca
+* Nasumicno postavljeni razliciti oblici na stazu(kocka,torus,cajnik)
+
+**Za sledecu nedelju je planirano:**
+* Otkrivanje i ispravljanje greske unutar koda koji se odnosi na pokretanje igraca
+* Postavljanje ogranicenja kretanja igraca
+
+_Trenutni izgled:_
+!https://github.com/MATF-RG19/RG51-liftordie/blob/master/Slike/nedelja3.png(Slika 3)!
