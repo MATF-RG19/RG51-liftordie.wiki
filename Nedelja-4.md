@@ -7,7 +7,7 @@
 
 **Za sledecu nedelju je planirano:**
 * Primena tekstura
-* Promena koda koji se odnosi na random postavljanje objekata
+* Dodati vise mogucnosti za pozicioniranje kamere
 
 _Trenutni izgled kraja staze:_
 ![Slika 4](https://github.com/MATF-RG19/RG51-liftordie/blob/master/Slike/nedelja4.png)
